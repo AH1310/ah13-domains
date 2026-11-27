@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ah13-domain",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-27",
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "routes": [
+    { "pattern": "ah13-ar.com/*", "zone_name": "ah13-ar.com" },
+    { "pattern": "*.ah13-ar.com/*", "zone_name": "ah13-ar.com" }
+  ]
+}
